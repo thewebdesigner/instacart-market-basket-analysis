@@ -37,7 +37,7 @@ The data covers 206,209 customers. Each has between 4 and 100 orders.
 
 ## Data quality checks
 
-Run before any analysis (`sql/04_data_quality_checks.sql`):
+Run before any analysis (`04_data_quality_checks.sql`):
 
 - Row counts of all six tables verified after loading.
 - NULLs in `days_since_prior_order` match the first orders exactly (206,209), so they are legitimate and not missing data.
@@ -57,19 +57,19 @@ Run before any analysis (`sql/04_data_quality_checks.sql`):
 ## Repository structure
 
 ```
-sql/
+sql
   01_create_tables.sql
   02_load_data.sql
   03_indexes.sql
   04_data_quality_checks.sql
   05_analysis.sql
   06_powerbi_queries.sql
-notebooks/
+notebooks
   instacart_market_basket.ipynb     (products bought together: top-100 pairs and lift)
-dashboard/
-  instacart_dashboard.pbix
-  dashboard_screenshot.png
-data/
+dashboard
+ ic_dashboard
+ Ic-dsshboard
+data
   product_pairs.csv                 (1,752 pairs with lift)
 ```
 
@@ -87,4 +87,4 @@ SQL Server Express and SSMS (loading, indexing, quality checks, analysis), Pytho
 
 ## Author
 
-Cherie Oigbochie - LinkedIn link - https://www.linkedin.com/in/cherieoigbochie/
+Cherie Oigbochie - https://www.linkedin.com/in/cherieoigbochie/
