@@ -79,7 +79,7 @@ data
 2. In SQL Server Management Studio, run the scripts in `sql/` in order (01 to 04). Edit the folder path in `02_load_data.sql` first.
 3. Run the queries in `05_analysis.sql` one at a time.
 4. Install the Python libraries: `pip install pandas pyodbc sqlalchemy jupyter matplotlib`. Open the notebook and change the `SERVER=` value in the connection string to your own SQL Server instance.
-5. Open `dashboard/instacart_dashboard.pbix` in Power BI Desktop and update the data source to your server.
+5. Open `instacart_dashboard.pbix` in Power BI Desktop and update the data source to your server.
 
 ## Tools
 
