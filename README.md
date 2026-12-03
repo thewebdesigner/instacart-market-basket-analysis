@@ -2,7 +2,7 @@
 
 An end-to-end analysis of 3.4 million grocery orders using **SQL Server**, **Python** and **Power BI**: loading and indexing about 37 million rows, checking data quality, answering five business questions, and building an interactive dashboard.
 
-![Dashboard](dashboard/Ic-dsshboard)
+![Dashboard](Ic-dsshboard)
 
 ## Dataset
 
